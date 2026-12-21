@@ -1,0 +1,17 @@
+{
+    "split_mapping": {
+        "0": "training",
+        "1": "validation",
+        "2": "test"
+    },
+    "test_split_used": false,
+    "feature_count": 78,
+    "strategies": [
+        "original",
+        "undersample",
+        "oversample",
+        "combined"
+    ],
+    "oversampling_method": "Random duplication of existing training records",
+    "synthetic_smote_used": false
+}

@@ -1,0 +1,16 @@
+class,training_count
+BENIGN,15600
+DoS GoldenEye,1504
+DoS Hulk,1500
+SSH-Patator,1413
+DDoS,1200
+PortScan,1146
+Bot,749
+FTP-Patator,608
+DoS slowloris,600
+Web Attack � Brute Force,410
+Web Attack � XSS,389
+DoS Slowhttptest,300
+Infiltration,24
+Web Attack � Sql Injection,14
+Heartbleed,8

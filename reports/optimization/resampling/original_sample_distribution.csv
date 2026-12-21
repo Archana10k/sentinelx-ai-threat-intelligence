@@ -1,0 +1,16 @@
+class,full_training_count,sample_count_before_resampling
+BENIGN,1502660,15600
+Bot,1353,749
+DDoS,89692,1200
+DoS GoldenEye,7261,1504
+DoS Hulk,121070,1500
+DoS Slowhttptest,3705,300
+DoS slowloris,3757,600
+FTP-Patator,4130,608
+Heartbleed,8,8
+Infiltration,24,24
+PortScan,63481,1146
+SSH-Patator,2301,1413
+Web Attack � Brute Force,1029,410
+Web Attack � Sql Injection,14,14
+Web Attack � XSS,450,389
