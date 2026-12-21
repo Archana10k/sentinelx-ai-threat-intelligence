@@ -8,14 +8,14 @@
     "test_split_used": false,
     "top_features": [
         "Destination Port",
-        "min_seg_size_forward",
         "PSH Flag Count",
-        "Total Length of Fwd Packets",
-        "Init_Win_bytes_backward",
-        "Bwd Packet Length Min",
-        "Bwd Packets/s",
-        "Flow IAT Max",
+        "Init_Win_bytes_forward",
         "Fwd IAT Min",
-        "Fwd IAT Std"
+        "Packet Length Mean",
+        "Total Length of Fwd Packets",
+        "Bwd Packets/s",
+        "min_seg_size_forward",
+        "Fwd Header Length",
+        "Bwd Packet Length Min"
     ]
 }

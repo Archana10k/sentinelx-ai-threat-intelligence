@@ -237,3 +237,209 @@ st.divider()
 st.caption(
     "SentinelX | AI/ML Network Threat Intelligence Project"
 )
+
+# ============================================================
+# STAGE 27: EXPLAINABLE AI - SHAP INTEGRATION
+# ============================================================
+
+from pathlib import Path
+
+XAI_DIR = Path("reports/xai")
+
+st.divider()
+st.header("🧠 Explainable AI - Model Insights")
+
+st.write(
+    "Understand which network traffic features influence "
+    "SentinelX predictions using SHAP analysis."
+)
+
+global_file = XAI_DIR / "shap_global_importance.csv"
+classwise_file = XAI_DIR / "shap_classwise_importance.csv"
+summary_file = XAI_DIR / "individual_prediction_summary.csv"
+
+# ------------------------------------------------------------
+# 1. GLOBAL FEATURE IMPORTANCE
+# ------------------------------------------------------------
+
+st.subheader("1. Global Feature Importance")
+
+if global_file.exists():
+
+    global_df = pd.read_csv(global_file)
+
+    if {"feature", "mean_absolute_shap"}.issubset(global_df.columns):
+
+        global_df = global_df.sort_values(
+            "mean_absolute_shap",
+            ascending=False
+        )
+
+        top_features = global_df.head(15)
+
+        st.write("Top 15 features influencing model predictions.")
+
+        st.bar_chart(
+            top_features.set_index("feature")[
+                "mean_absolute_shap"
+            ]
+        )
+
+        st.dataframe(
+            top_features,
+            use_container_width=True
+        )
+
+        st.download_button(
+            "Download Global SHAP Report",
+            data=global_df.to_csv(index=False).encode("utf-8"),
+            file_name="shap_global_importance.csv",
+            mime="text/csv"
+        )
+
+    else:
+        st.warning("Global SHAP report has unexpected columns.")
+
+else:
+    st.warning("Global SHAP report not found.")
+
+# ------------------------------------------------------------
+# 2. CLASS-WISE FEATURE IMPORTANCE
+# ------------------------------------------------------------
+
+st.divider()
+st.subheader("2. Class-Wise Feature Importance")
+
+if classwise_file.exists():
+
+    classwise_df = pd.read_csv(classwise_file)
+
+    required = {
+        "traffic_class",
+        "feature",
+        "mean_absolute_shap"
+    }
+
+    if required.issubset(classwise_df.columns):
+
+        available_classes = sorted(
+            classwise_df["traffic_class"].dropna().unique()
+        )
+
+        selected_class = st.selectbox(
+            "Select a traffic class",
+            available_classes
+        )
+
+        selected_df = classwise_df[
+            classwise_df["traffic_class"] == selected_class
+        ].sort_values(
+            "mean_absolute_shap",
+            ascending=False
+        ).head(15)
+
+        st.write(
+            f"Most influential features for: {selected_class}"
+        )
+
+        st.bar_chart(
+            selected_df.set_index("feature")[
+                "mean_absolute_shap"
+            ]
+        )
+
+        st.dataframe(
+            selected_df,
+            use_container_width=True
+        )
+
+    else:
+        st.warning("Class-wise SHAP report has unexpected columns.")
+
+else:
+    st.warning("Class-wise SHAP report not found.")
+
+# ------------------------------------------------------------
+# 3. INDIVIDUAL PREDICTION EXPLANATIONS
+# ------------------------------------------------------------
+
+st.divider()
+st.subheader("3. Individual Prediction Explanations")
+
+if summary_file.exists():
+
+    individual_df = pd.read_csv(summary_file)
+
+    st.write("Summary of individually explained predictions.")
+
+    st.dataframe(
+        individual_df,
+        use_container_width=True
+    )
+
+    st.download_button(
+        "Download Individual Prediction Summary",
+        data=individual_df.to_csv(index=False).encode("utf-8"),
+        file_name="individual_prediction_summary.csv",
+        mime="text/csv"
+    )
+
+else:
+    st.info("Individual prediction summary is not available.")
+
+# ------------------------------------------------------------
+# 4. INDIVIDUAL SHAP DETAIL FILES
+# ------------------------------------------------------------
+
+st.divider()
+st.subheader("4. Explore Individual SHAP Reports")
+
+individual_dir = XAI_DIR / "individual_predictions"
+
+if individual_dir.exists():
+
+    explanation_files = sorted(
+        individual_dir.glob("prediction_*.csv")
+    )
+
+    if explanation_files:
+
+        selected_file = st.selectbox(
+            "Choose an individual prediction report",
+            explanation_files,
+            format_func=lambda path: path.name
+        )
+
+        explanation_df = pd.read_csv(selected_file)
+
+        st.dataframe(
+            explanation_df,
+            use_container_width=True
+        )
+
+        st.download_button(
+            "Download Selected Explanation",
+            data=selected_file.read_bytes(),
+            file_name=selected_file.name,
+            mime="text/csv"
+        )
+
+    else:
+        st.info("No individual SHAP report files found.")
+
+else:
+    st.info("Individual explanation folder not found.")
+
+# ------------------------------------------------------------
+# EXPLANATION LIMITATIONS
+# ------------------------------------------------------------
+
+st.divider()
+
+st.caption(
+    "SHAP importance describes model behavior, not causation. "
+    "Mean absolute SHAP values show influence magnitude, "
+    "not whether a feature increases or decreases a prediction. "
+    "These explanations were generated using validation data; "
+    "the held-out test split was not used."
+)
