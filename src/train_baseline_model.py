@@ -20,10 +20,7 @@ import pandas as pd
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import SGDClassifier
-from sklearn.metrics import (
-    confusion_matrix,
-    classification_report
-)
+
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -340,16 +337,7 @@ def main():
 
     for split_name, matrix in confusion_matrices.items():
 
-        report = classification_report(
-            np.repeat(classes, matrix.sum(axis=1)),
-            np.concatenate([
-                np.repeat(classes, row.sum())
-                for row in matrix
-            ]) if matrix.sum() else [],
-            labels=classes,
-            output_dict=True,
-            zero_division=0
-        )
+     
 
         # Calculate metrics directly from the confusion matrix.
         tp = np.diag(matrix).astype(float)
