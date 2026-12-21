@@ -1,0 +1,244 @@
+model,actual_class,predicted_class,misclassified_count
+Decision Tree,BENIGN,Bot,266
+Decision Tree,BENIGN,PortScan,230
+Decision Tree,BENIGN,Web Attack � XSS,178
+Decision Tree,BENIGN,Web Attack � Brute Force,175
+Decision Tree,BENIGN,DoS GoldenEye,171
+Decision Tree,BENIGN,DoS Hulk,169
+Decision Tree,BENIGN,DDoS,163
+Decision Tree,Web Attack � Brute Force,Web Attack � XSS,93
+Decision Tree,BENIGN,DoS slowloris,81
+Decision Tree,BENIGN,DoS Slowhttptest,79
+Decision Tree,BENIGN,SSH-Patator,34
+Decision Tree,BENIGN,FTP-Patator,32
+Decision Tree,Web Attack � XSS,Web Attack � Brute Force,32
+Decision Tree,DoS Hulk,PortScan,31
+Decision Tree,PortScan,BENIGN,26
+Decision Tree,DoS Hulk,DoS GoldenEye,18
+Decision Tree,DoS Hulk,BENIGN,16
+Decision Tree,DDoS,BENIGN,14
+Decision Tree,BENIGN,Infiltration,11
+Decision Tree,BENIGN,Web Attack � Sql Injection,10
+Decision Tree,DoS Hulk,DoS slowloris,8
+Decision Tree,DoS Slowhttptest,BENIGN,5
+Decision Tree,Bot,BENIGN,4
+Decision Tree,DoS Slowhttptest,DoS slowloris,4
+Decision Tree,DoS slowloris,DoS Slowhttptest,4
+Decision Tree,FTP-Patator,BENIGN,4
+Decision Tree,DDoS,DoS Hulk,3
+Decision Tree,DoS Hulk,DoS Slowhttptest,3
+Decision Tree,DoS Hulk,Web Attack � Sql Injection,3
+Decision Tree,PortScan,DoS Hulk,3
+Decision Tree,DoS slowloris,Web Attack � XSS,2
+Decision Tree,PortScan,Web Attack � XSS,2
+Decision Tree,DoS GoldenEye,DoS Slowhttptest,1
+Decision Tree,DoS Hulk,DDoS,1
+Decision Tree,DoS Hulk,Web Attack � XSS,1
+Decision Tree,DoS Slowhttptest,DoS Hulk,1
+Decision Tree,DoS slowloris,DoS Hulk,1
+Decision Tree,DoS slowloris,PortScan,1
+Decision Tree,DoS slowloris,Web Attack � Brute Force,1
+Decision Tree,PortScan,FTP-Patator,1
+Decision Tree,Web Attack � Brute Force,BENIGN,1
+Decision Tree,Web Attack � Sql Injection,DoS GoldenEye,1
+Decision Tree,Web Attack � Sql Injection,DoS Slowhttptest,1
+Extra Trees,BENIGN,Bot,8325
+Extra Trees,BENIGN,Web Attack � XSS,2762
+Extra Trees,BENIGN,Web Attack � Brute Force,505
+Extra Trees,BENIGN,PortScan,231
+Extra Trees,BENIGN,Web Attack � Sql Injection,229
+Extra Trees,BENIGN,DoS Hulk,180
+Extra Trees,DoS Hulk,Web Attack � XSS,149
+Extra Trees,BENIGN,DoS Slowhttptest,140
+Extra Trees,BENIGN,DoS GoldenEye,106
+Extra Trees,Web Attack � Brute Force,Web Attack � XSS,106
+Extra Trees,BENIGN,FTP-Patator,58
+Extra Trees,BENIGN,DDoS,52
+Extra Trees,BENIGN,DoS slowloris,45
+Extra Trees,DoS Hulk,DoS GoldenEye,34
+Extra Trees,PortScan,BENIGN,29
+Extra Trees,SSH-Patator,Web Attack � Sql Injection,27
+Extra Trees,DDoS,BENIGN,24
+Extra Trees,Web Attack � Brute Force,Web Attack � Sql Injection,13
+Extra Trees,BENIGN,Infiltration,12
+Extra Trees,Web Attack � XSS,Web Attack � Brute Force,11
+Extra Trees,DoS Hulk,BENIGN,7
+Extra Trees,PortScan,DoS Hulk,6
+Extra Trees,DoS slowloris,BENIGN,5
+Extra Trees,DoS Slowhttptest,DoS slowloris,4
+Extra Trees,FTP-Patator,Web Attack � Sql Injection,4
+Extra Trees,DoS Slowhttptest,BENIGN,3
+Extra Trees,BENIGN,SSH-Patator,2
+Extra Trees,DoS slowloris,DoS Slowhttptest,2
+Extra Trees,PortScan,DoS slowloris,2
+Extra Trees,Bot,BENIGN,1
+Extra Trees,DDoS,Bot,1
+Extra Trees,DDoS,DoS GoldenEye,1
+Extra Trees,DoS GoldenEye,BENIGN,1
+Extra Trees,DoS GoldenEye,DoS Slowhttptest,1
+Extra Trees,DoS slowloris,DoS Hulk,1
+Extra Trees,DoS slowloris,Web Attack � Sql Injection,1
+Extra Trees,PortScan,Web Attack � Brute Force,1
+Extra Trees,PortScan,Web Attack � XSS,1
+Extra Trees,SSH-Patator,BENIGN,1
+Extra Trees,Web Attack � Brute Force,BENIGN,1
+Extra Trees,Web Attack � XSS,Web Attack � Sql Injection,1
+Gradient Boosting,BENIGN,Infiltration,4269
+Gradient Boosting,BENIGN,Web Attack � Brute Force,299
+Gradient Boosting,BENIGN,SSH-Patator,284
+Gradient Boosting,DoS Hulk,BENIGN,279
+Gradient Boosting,BENIGN,Bot,255
+Gradient Boosting,BENIGN,DoS Slowhttptest,223
+Gradient Boosting,BENIGN,PortScan,154
+Gradient Boosting,BENIGN,DoS GoldenEye,103
+Gradient Boosting,BENIGN,Web Attack � XSS,98
+Gradient Boosting,Web Attack � Brute Force,Web Attack � XSS,86
+Gradient Boosting,BENIGN,DDoS,84
+Gradient Boosting,BENIGN,Web Attack � Sql Injection,83
+Gradient Boosting,BENIGN,DoS slowloris,49
+Gradient Boosting,BENIGN,DoS Hulk,48
+Gradient Boosting,DoS GoldenEye,Infiltration,47
+Gradient Boosting,BENIGN,Heartbleed,45
+Gradient Boosting,DoS Slowhttptest,BENIGN,44
+Gradient Boosting,DDoS,BENIGN,29
+Gradient Boosting,DoS slowloris,BENIGN,27
+Gradient Boosting,PortScan,BENIGN,26
+Gradient Boosting,Web Attack � Brute Force,BENIGN,25
+Gradient Boosting,Web Attack � XSS,Web Attack � Brute Force,23
+Gradient Boosting,Bot,BENIGN,22
+Gradient Boosting,BENIGN,FTP-Patator,16
+Gradient Boosting,DoS GoldenEye,BENIGN,15
+Gradient Boosting,DoS Slowhttptest,Infiltration,11
+Gradient Boosting,Web Attack � Brute Force,Infiltration,11
+Gradient Boosting,PortScan,DoS Hulk,8
+Gradient Boosting,PortScan,Bot,7
+Gradient Boosting,DoS slowloris,DoS GoldenEye,6
+Gradient Boosting,Bot,Heartbleed,4
+Gradient Boosting,Bot,Web Attack � Brute Force,4
+Gradient Boosting,DoS Hulk,DoS slowloris,4
+Gradient Boosting,DoS Slowhttptest,DoS slowloris,4
+Gradient Boosting,DoS slowloris,Infiltration,4
+Gradient Boosting,FTP-Patator,BENIGN,4
+Gradient Boosting,Web Attack � Sql Injection,BENIGN,4
+Gradient Boosting,Web Attack � XSS,BENIGN,4
+Gradient Boosting,DDoS,DoS Hulk,3
+Gradient Boosting,DoS Hulk,Infiltration,3
+Gradient Boosting,DoS Hulk,PortScan,3
+Gradient Boosting,DDoS,DoS GoldenEye,2
+Gradient Boosting,DoS GoldenEye,Web Attack � Sql Injection,2
+Gradient Boosting,DoS Hulk,DDoS,2
+Gradient Boosting,DoS Hulk,DoS Slowhttptest,2
+Gradient Boosting,DoS Hulk,SSH-Patator,2
+Gradient Boosting,DoS Hulk,Web Attack � Sql Injection,2
+Gradient Boosting,Infiltration,BENIGN,2
+Gradient Boosting,Infiltration,Heartbleed,2
+Gradient Boosting,PortScan,Web Attack � XSS,2
+Gradient Boosting,DoS GoldenEye,DoS Slowhttptest,1
+Gradient Boosting,DoS Hulk,Web Attack � Brute Force,1
+Gradient Boosting,DoS Hulk,Web Attack � XSS,1
+Gradient Boosting,DoS slowloris,PortScan,1
+Gradient Boosting,Infiltration,Web Attack � Brute Force,1
+Hist Gradient Boosting,BENIGN,Bot,232
+Hist Gradient Boosting,BENIGN,PortScan,142
+Hist Gradient Boosting,DoS Hulk,BENIGN,94
+Hist Gradient Boosting,Web Attack � Brute Force,Web Attack � XSS,88
+Hist Gradient Boosting,BENIGN,DoS Hulk,58
+Hist Gradient Boosting,Web Attack � XSS,Web Attack � Brute Force,36
+Hist Gradient Boosting,BENIGN,SSH-Patator,35
+Hist Gradient Boosting,PortScan,BENIGN,26
+Hist Gradient Boosting,BENIGN,DDoS,25
+Hist Gradient Boosting,DoS Hulk,PortScan,18
+Hist Gradient Boosting,BENIGN,DoS slowloris,16
+Hist Gradient Boosting,DDoS,BENIGN,16
+Hist Gradient Boosting,DoS Hulk,DoS GoldenEye,14
+Hist Gradient Boosting,BENIGN,DoS Slowhttptest,13
+Hist Gradient Boosting,DoS Slowhttptest,DoS slowloris,13
+Hist Gradient Boosting,BENIGN,Web Attack � XSS,11
+Hist Gradient Boosting,BENIGN,DoS GoldenEye,10
+Hist Gradient Boosting,BENIGN,Web Attack � Brute Force,7
+Hist Gradient Boosting,DoS Hulk,Web Attack � XSS,7
+Hist Gradient Boosting,FTP-Patator,BENIGN,4
+Hist Gradient Boosting,PortScan,Bot,4
+Hist Gradient Boosting,Bot,BENIGN,3
+Hist Gradient Boosting,DDoS,DoS Hulk,3
+Hist Gradient Boosting,DoS Slowhttptest,BENIGN,3
+Hist Gradient Boosting,DoS slowloris,BENIGN,3
+Hist Gradient Boosting,DoS slowloris,PortScan,3
+Hist Gradient Boosting,BENIGN,Heartbleed,2
+Hist Gradient Boosting,BENIGN,Web Attack � Sql Injection,2
+Hist Gradient Boosting,DoS GoldenEye,DoS Hulk,2
+Hist Gradient Boosting,DoS slowloris,DoS Slowhttptest,2
+Hist Gradient Boosting,PortScan,DoS Hulk,2
+Hist Gradient Boosting,PortScan,Web Attack � XSS,2
+Hist Gradient Boosting,DoS GoldenEye,BENIGN,1
+Hist Gradient Boosting,DoS GoldenEye,DoS Slowhttptest,1
+Hist Gradient Boosting,DoS Hulk,DDoS,1
+Hist Gradient Boosting,DoS Hulk,Web Attack � Brute Force,1
+Hist Gradient Boosting,DoS Slowhttptest,PortScan,1
+Hist Gradient Boosting,DoS slowloris,DoS Hulk,1
+Hist Gradient Boosting,DoS slowloris,Web Attack � XSS,1
+Hist Gradient Boosting,Web Attack � XSS,BENIGN,1
+Random Forest,BENIGN,Bot,928
+Random Forest,BENIGN,Web Attack � Brute Force,199
+Random Forest,BENIGN,PortScan,151
+Random Forest,BENIGN,Web Attack � XSS,127
+Random Forest,DoS Hulk,BENIGN,125
+Random Forest,Web Attack � Brute Force,Web Attack � XSS,98
+Random Forest,BENIGN,DoS Slowhttptest,96
+Random Forest,BENIGN,DoS GoldenEye,72
+Random Forest,BENIGN,DoS Hulk,60
+Random Forest,BENIGN,DDoS,36
+Random Forest,Web Attack � XSS,Web Attack � Brute Force,28
+Random Forest,DDoS,BENIGN,26
+Random Forest,BENIGN,SSH-Patator,23
+Random Forest,DoS Hulk,DoS GoldenEye,17
+Random Forest,DoS Hulk,PortScan,13
+Random Forest,PortScan,BENIGN,11
+Random Forest,DoS Hulk,Web Attack � XSS,8
+Random Forest,BENIGN,DoS slowloris,6
+Random Forest,DoS slowloris,BENIGN,6
+Random Forest,Bot,BENIGN,5
+Random Forest,FTP-Patator,BENIGN,4
+Random Forest,Web Attack � XSS,BENIGN,4
+Random Forest,BENIGN,FTP-Patator,3
+Random Forest,DoS Slowhttptest,BENIGN,3
+Random Forest,DoS Slowhttptest,DoS slowloris,3
+Random Forest,PortScan,DoS Hulk,3
+Random Forest,DoS slowloris,DoS Slowhttptest,2
+Random Forest,Web Attack � Sql Injection,Web Attack � Brute Force,2
+Random Forest,DoS GoldenEye,BENIGN,1
+Random Forest,DoS GoldenEye,DoS Slowhttptest,1
+Random Forest,DoS Hulk,DDoS,1
+Random Forest,DoS Hulk,Web Attack � Brute Force,1
+Random Forest,DoS slowloris,DoS Hulk,1
+Random Forest,PortScan,Web Attack � Brute Force,1
+Random Forest,PortScan,Web Attack � XSS,1
+Random Forest,Web Attack � Brute Force,BENIGN,1
+SGD Baseline,DoS Hulk,BENIGN,20666
+SGD Baseline,BENIGN,Infiltration,15947
+SGD Baseline,DDoS,BENIGN,14950
+SGD Baseline,PortScan,BENIGN,13606
+SGD Baseline,DoS Hulk,Heartbleed,5073
+SGD Baseline,DDoS,Heartbleed,4140
+SGD Baseline,BENIGN,Heartbleed,3566
+SGD Baseline,FTP-Patator,BENIGN,909
+SGD Baseline,DoS GoldenEye,BENIGN,877
+SGD Baseline,DoS slowloris,BENIGN,732
+SGD Baseline,DoS Slowhttptest,BENIGN,662
+SGD Baseline,SSH-Patator,Infiltration,426
+SGD Baseline,DoS GoldenEye,Heartbleed,327
+SGD Baseline,DoS GoldenEye,Infiltration,313
+SGD Baseline,Bot,BENIGN,294
+SGD Baseline,Web Attack � Brute Force,BENIGN,213
+SGD Baseline,DoS Hulk,Infiltration,201
+SGD Baseline,BENIGN,DoS GoldenEye,169
+SGD Baseline,DoS Slowhttptest,Infiltration,96
+SGD Baseline,Web Attack � XSS,BENIGN,95
+SGD Baseline,DoS slowloris,Infiltration,58
+SGD Baseline,DDoS,Infiltration,42
+SGD Baseline,SSH-Patator,BENIGN,38
+SGD Baseline,Web Attack � Brute Force,Infiltration,12
+SGD Baseline,Bot,Infiltration,8
+SGD Baseline,Web Attack � Sql Injection,BENIGN,4
+SGD Baseline,Web Attack � XSS,Infiltration,3
+SGD Baseline,Heartbleed,Infiltration,2

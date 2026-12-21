@@ -1,0 +1,60 @@
+model,actual_class,predicted_class,misclassified_count
+Decision Tree,PortScan,BENIGN,26
+Decision Tree,DoS Hulk,BENIGN,16
+Decision Tree,DDoS,BENIGN,14
+Decision Tree,DoS Slowhttptest,BENIGN,5
+Decision Tree,Bot,BENIGN,4
+Decision Tree,FTP-Patator,BENIGN,4
+Decision Tree,Web Attack � Brute Force,BENIGN,1
+Extra Trees,PortScan,BENIGN,29
+Extra Trees,DDoS,BENIGN,24
+Extra Trees,DoS Hulk,BENIGN,7
+Extra Trees,DoS slowloris,BENIGN,5
+Extra Trees,DoS Slowhttptest,BENIGN,3
+Extra Trees,Bot,BENIGN,1
+Extra Trees,DoS GoldenEye,BENIGN,1
+Extra Trees,SSH-Patator,BENIGN,1
+Extra Trees,Web Attack � Brute Force,BENIGN,1
+Gradient Boosting,DoS Hulk,BENIGN,279
+Gradient Boosting,DoS Slowhttptest,BENIGN,44
+Gradient Boosting,DDoS,BENIGN,29
+Gradient Boosting,DoS slowloris,BENIGN,27
+Gradient Boosting,PortScan,BENIGN,26
+Gradient Boosting,Web Attack � Brute Force,BENIGN,25
+Gradient Boosting,Bot,BENIGN,22
+Gradient Boosting,DoS GoldenEye,BENIGN,15
+Gradient Boosting,FTP-Patator,BENIGN,4
+Gradient Boosting,Web Attack � Sql Injection,BENIGN,4
+Gradient Boosting,Web Attack � XSS,BENIGN,4
+Gradient Boosting,Infiltration,BENIGN,2
+Hist Gradient Boosting,DoS Hulk,BENIGN,94
+Hist Gradient Boosting,PortScan,BENIGN,26
+Hist Gradient Boosting,DDoS,BENIGN,16
+Hist Gradient Boosting,FTP-Patator,BENIGN,4
+Hist Gradient Boosting,Bot,BENIGN,3
+Hist Gradient Boosting,DoS Slowhttptest,BENIGN,3
+Hist Gradient Boosting,DoS slowloris,BENIGN,3
+Hist Gradient Boosting,DoS GoldenEye,BENIGN,1
+Hist Gradient Boosting,Web Attack � XSS,BENIGN,1
+Random Forest,DoS Hulk,BENIGN,125
+Random Forest,DDoS,BENIGN,26
+Random Forest,PortScan,BENIGN,11
+Random Forest,DoS slowloris,BENIGN,6
+Random Forest,Bot,BENIGN,5
+Random Forest,FTP-Patator,BENIGN,4
+Random Forest,Web Attack � XSS,BENIGN,4
+Random Forest,DoS Slowhttptest,BENIGN,3
+Random Forest,DoS GoldenEye,BENIGN,1
+Random Forest,Web Attack � Brute Force,BENIGN,1
+SGD Baseline,DoS Hulk,BENIGN,20666
+SGD Baseline,DDoS,BENIGN,14950
+SGD Baseline,PortScan,BENIGN,13606
+SGD Baseline,FTP-Patator,BENIGN,909
+SGD Baseline,DoS GoldenEye,BENIGN,877
+SGD Baseline,DoS slowloris,BENIGN,732
+SGD Baseline,DoS Slowhttptest,BENIGN,662
+SGD Baseline,Bot,BENIGN,294
+SGD Baseline,Web Attack � Brute Force,BENIGN,213
+SGD Baseline,Web Attack � XSS,BENIGN,95
+SGD Baseline,SSH-Patator,BENIGN,38
+SGD Baseline,Web Attack � Sql Injection,BENIGN,4
