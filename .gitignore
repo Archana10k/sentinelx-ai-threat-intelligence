@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/raw/cicids2017/*.csv
+
+# SentinelX generated datasets and model files
+data/raw/
+data/processed/*.csv
+data/preprocessed/*.csv
+data/preprocessed/*.joblib
+
+# Machine learning model artifacts
+*.pkl
+*.pt
+*.pth
+*.onnx

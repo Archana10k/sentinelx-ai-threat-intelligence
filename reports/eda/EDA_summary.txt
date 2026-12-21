@@ -1,0 +1,111 @@
+SENTINELX - EDA SUMMARY
+==================================================
+Total records: 2,574,264
+Total columns: 80
+Numerical features: 78
+Labels: 15
+Sample size: 100,000
+
+LABEL DISTRIBUTION
+                     Label   Count  Percentage
+                    BENIGN 2148386      83.456
+                  DoS Hulk  172849       6.715
+                      DDoS  128016       4.973
+                  PortScan   90819       3.528
+             DoS GoldenEye   10286       0.400
+               FTP-Patator    5933       0.230
+             DoS slowloris    5385       0.209
+          DoS Slowhttptest    5228       0.203
+               SSH-Patator    3219       0.125
+                       Bot    1953       0.076
+  Web Attack � Brute Force    1470       0.057
+          Web Attack � XSS     652       0.025
+              Infiltration      36       0.001
+Web Attack � Sql Injection      21       0.001
+                Heartbleed      11       0.000
+
+MISSING VALUES
+       Feature  Missing_Count  Missing_Percentage
+  Flow Bytes/s           1624              0.0631
+Flow Packets/s           1624              0.0631
+
+OUTLIER ANALYSIS (SAMPLE)
+                    Feature  Outlier_Count_In_Sample  Sample_Count   Lower_Bound  Upper_Bound  Outlier_Percentage
+           Destination Port                    34564        100000  8.000000e+01 8.000000e+01              34.564
+              Flow Duration                    18041        100000 -1.398346e+07 2.354373e+07              18.041
+          Total Fwd Packets                     3800        100000 -2.500000e+00 9.500000e+00               3.800
+     Total Backward Packets                     2799        100000 -6.500000e+00 1.350000e+01               2.799
+Total Length of Fwd Packets                    14292        100000 -1.900000e+01 1.010000e+02              14.292
+Total Length of Bwd Packets                      964        100000 -1.740150e+04 2.900250e+04               0.964
+      Fwd Packet Length Max                    12255        100000 -3.150000e+01 6.850000e+01              12.255
+      Fwd Packet Length Min                    14608        100000 -9.000000e+00 1.500000e+01              14.608
+     Fwd Packet Length Mean                    10594        100000 -2.507143e+01 5.778571e+01              10.594
+      Fwd Packet Length Std                    10700        100000 -1.539480e+01 2.565801e+01              10.700
+      Bwd Packet Length Max                        0        100000 -8.760000e+03 1.460000e+04               0.000
+      Bwd Packet Length Min                    21718        100000  0.000000e+00 0.000000e+00              21.718
+     Bwd Packet Length Mean                        0        100000 -3.480300e+03 5.800500e+03               0.000
+      Bwd Packet Length Std                      127        100000 -3.808379e+03 6.347298e+03               0.127
+               Flow Bytes/s                    20858         99984 -3.097820e+04 5.166439e+04              20.861
+             Flow Packets/s                    17554         99984 -9.473797e+01 1.594073e+02              17.557
+              Flow IAT Mean                    12966        100000 -3.235834e+06 5.449243e+06              12.966
+               Flow IAT Std                    15998        100000 -6.475194e+06 1.086106e+07              15.998
+               Flow IAT Max                    16274        100000 -1.371427e+07 2.305656e+07              16.274
+               Flow IAT Min                    13904        100000 -5.450000e+01 9.350000e+01              13.904
+              Fwd IAT Total                    18090        100000 -1.224429e+07 2.040862e+07              18.090
+               Fwd IAT Mean                    16566        100000 -3.429770e+06 5.717029e+06              16.566
+                Fwd IAT Std                    15865        100000 -6.101478e+06 1.016913e+07              15.865
+                Fwd IAT Max                    16239        100000 -1.211544e+07 2.019373e+07              16.239
+                Fwd IAT Min                    11050        100000 -1.970000e+02 3.310000e+02              11.050
+              Bwd IAT Total                    13404        100000 -1.803530e+06 3.005882e+06              13.404
+               Bwd IAT Mean                    12919        100000 -4.315534e+05 7.192557e+05              12.919
+                Bwd IAT Std                    12700        100000 -8.386604e+05 1.397767e+06              12.700
+                Bwd IAT Max                    13316        100000 -1.781921e+06 2.969869e+06              13.316
+                Bwd IAT Min                    16957        100000 -7.050000e+01 1.175000e+02              16.957
+              Fwd PSH Flags                     3153        100000  0.000000e+00 0.000000e+00               3.153
+              Bwd PSH Flags                        0        100000  0.000000e+00 0.000000e+00               0.000
+              Fwd URG Flags                        0        100000  0.000000e+00 0.000000e+00               0.000
+              Bwd URG Flags                        0        100000  0.000000e+00 0.000000e+00               0.000
+          Fwd Header Length                    28870        100000  3.000000e+01 1.420000e+02              28.870
+          Bwd Header Length                     3286        100000 -1.360000e+02 2.800000e+02               3.286
+              Fwd Packets/s                    17691        100000 -4.067412e+01 6.884513e+01              17.691
+              Bwd Packets/s                    17925        100000 -3.215792e+01 5.372946e+01              17.925
+          Min Packet Length                    13298        100000 -9.000000e+00 1.500000e+01              13.298
+          Max Packet Length                        0        100000 -8.745000e+03 1.459100e+04               0.000
+         Packet Length Mean                        0        100000 -1.729050e+03 2.897750e+03               0.000
+          Packet Length Std                        0        100000 -3.207494e+03 5.345823e+03               0.000
+     Packet Length Variance                     3818        100000 -6.858677e+06 1.143113e+07               3.818
+             FIN Flag Count                      147        100000  0.000000e+00 0.000000e+00               0.147
+             SYN Flag Count                     3153        100000  0.000000e+00 0.000000e+00               3.153
+             RST Flag Count                        5        100000  0.000000e+00 0.000000e+00               0.005
+             PSH Flag Count                        0        100000 -1.500000e+00 2.500000e+00               0.000
+             ACK Flag Count                        0        100000 -1.500000e+00 2.500000e+00               0.000
+             URG Flag Count                    13491        100000  0.000000e+00 0.000000e+00              13.491
+             CWE Flag Count                        0        100000  0.000000e+00 0.000000e+00               0.000
+             ECE Flag Count                        5        100000  0.000000e+00 0.000000e+00               0.005
+              Down/Up Ratio                     7216        100000 -1.500000e+00 2.500000e+00               7.216
+        Average Packet Size                        0        100000 -1.919083e+03 3.218472e+03               0.000
+       Avg Fwd Segment Size                    10594        100000 -2.507143e+01 5.778571e+01              10.594
+       Avg Bwd Segment Size                        0        100000 -3.480300e+03 5.800500e+03               0.000
+        Fwd Header Length.1                    28870        100000  3.000000e+01 1.420000e+02              28.870
+         Fwd Avg Bytes/Bulk                        0        100000  0.000000e+00 0.000000e+00               0.000
+       Fwd Avg Packets/Bulk                        0        100000  0.000000e+00 0.000000e+00               0.000
+          Fwd Avg Bulk Rate                        0        100000  0.000000e+00 0.000000e+00               0.000
+         Bwd Avg Bytes/Bulk                        0        100000  0.000000e+00 0.000000e+00               0.000
+       Bwd Avg Packets/Bulk                        0        100000  0.000000e+00 0.000000e+00               0.000
+          Bwd Avg Bulk Rate                        0        100000  0.000000e+00 0.000000e+00               0.000
+        Subflow Fwd Packets                     3800        100000 -2.500000e+00 9.500000e+00               3.800
+          Subflow Fwd Bytes                    14292        100000 -1.900000e+01 1.010000e+02              14.292
+        Subflow Bwd Packets                     2799        100000 -6.500000e+00 1.350000e+01               2.799
+          Subflow Bwd Bytes                      964        100000 -1.740150e+04 2.900250e+04               0.964
+     Init_Win_bytes_forward                     4107        100000 -1.171550e+04 2.013650e+04               4.107
+    Init_Win_bytes_backward                     2867        100000 -3.460000e+02 5.740000e+02               2.867
+           act_data_pkt_fwd                     2775        100000 -3.500000e+00 8.500000e+00               2.775
+       min_seg_size_forward                    11778        100000  2.000000e+01 2.000000e+01              11.778
+                Active Mean                    19880        100000 -2.986500e+03 4.977500e+03              19.880
+                 Active Std                     2444        100000  0.000000e+00 0.000000e+00               2.444
+                 Active Max                    19880        100000 -2.986500e+03 4.977500e+03              19.880
+                 Active Min                    19847        100000 -2.985000e+03 4.975000e+03              19.847
+                  Idle Mean                    16212        100000 -1.373972e+07 2.289953e+07              16.212
+                   Idle Std                    11027        100000  0.000000e+00 0.000000e+00              11.027
+                   Idle Max                    16214        100000 -1.381717e+07 2.302862e+07              16.214
+                   Idle Min                     7717        100000 -1.180170e+07 1.966950e+07               7.717
