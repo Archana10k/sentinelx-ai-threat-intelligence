@@ -1,0 +1,13 @@
+{
+    "evaluation": "untouched_test_set",
+    "model": "SentinelX PyTorch ANN",
+    "test_records": 387362,
+    "accuracy": 0.8989988692747353,
+    "balanced_accuracy": 0.8127070934304622,
+    "macro_f1": 0.4647789430929362,
+    "weighted_f1": 0.9208833458492316,
+    "attacks_missed_as_benign": 73,
+    "actual_attack_records": 63843,
+    "test_split_used_for_training": false,
+    "device": "cpu"
+}

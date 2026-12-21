@@ -1,0 +1,2 @@
+model,test_records,accuracy,balanced_accuracy,macro_f1,weighted_f1,test_split_used_for_training
+SentinelX PyTorch ANN,387362,0.8989988692747353,0.8127070934304622,0.4647789430929362,0.9208833458492316,False
