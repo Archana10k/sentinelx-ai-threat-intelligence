@@ -20,7 +20,7 @@ import pandas as pd
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import SGDClassifier
-
+from sklearn.metrics import confusion_matrix
 
 
 ROOT = Path(__file__).resolve().parents[1]

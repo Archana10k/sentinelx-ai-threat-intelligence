@@ -235,3 +235,11 @@ data/preprocessed/*.joblib
 *.pt
 *.pth
 *.onnx
+# Locally saved tree models
+data/models/
+# Generated split assignments
+data/group_aware/*.npy
+
+# Trained model artifacts
+data/models/
+models/
