@@ -1,0 +1,4 @@
+strategy,validation_records,accuracy,balanced_accuracy,macro_f1,configuration,learning_rate,max_iter,max_leaf_nodes,l2_regularization,min_samples_leaf
+tuning_higher_capacity,385967,0.9972925146450344,0.9464149782926229,0.8812695963448343,higher_capacity,0.08,150,47,2.0,30
+tuning_regularized,385967,0.997196651527203,0.9435108730351249,0.8764120384490689,regularized,0.05,180,31,2.0,20
+tuning_baseline,385967,0.9972121968976623,0.9435035570171735,0.8612023683276954,baseline,0.1,100,31,1.0,20
