@@ -1,0 +1,211 @@
+actual_class,predicted_class,records
+BENIGN,Bot,281
+BENIGN,PortScan,158
+BENIGN,DoS Hulk,143
+Web Attack � Brute Force,Web Attack � XSS,78
+DoS Hulk,BENIGN,72
+BENIGN,DoS GoldenEye,55
+Web Attack � XSS,Web Attack � Brute Force,38
+BENIGN,SSH-Patator,35
+DoS Hulk,DoS GoldenEye,32
+PortScan,BENIGN,30
+DDoS,BENIGN,25
+DoS Hulk,PortScan,22
+BENIGN,DDoS,21
+BENIGN,Web Attack � Brute Force,17
+BENIGN,DoS Slowhttptest,15
+BENIGN,DoS slowloris,14
+PortScan,Bot,13
+BENIGN,Web Attack � XSS,12
+BENIGN,FTP-Patator,10
+DoS Hulk,Web Attack � XSS,7
+DDoS,DoS Hulk,6
+DoS Slowhttptest,DoS slowloris,6
+DoS Slowhttptest,BENIGN,5
+DoS slowloris,DoS Slowhttptest,4
+Bot,BENIGN,3
+BENIGN,Heartbleed,3
+Infiltration,BENIGN,3
+PortScan,DoS slowloris,2
+BENIGN,Web Attack � Sql Injection,2
+DoS GoldenEye,DoS Slowhttptest,2
+PortScan,DoS GoldenEye,1
+DoS Hulk,DoS slowloris,1
+DoS slowloris,BENIGN,1
+PortScan,Web Attack � Brute Force,1
+Web Attack � XSS,DoS GoldenEye,1
+Web Attack � Sql Injection,Web Attack � Brute Force,1
+DDoS,Infiltration,0
+DDoS,Heartbleed,0
+DDoS,DoS slowloris,0
+DDoS,FTP-Patator,0
+Bot,DDoS,0
+BENIGN,Infiltration,0
+Bot,DoS Hulk,0
+Bot,DoS GoldenEye,0
+Bot,Web Attack � Brute Force,0
+Bot,DoS Slowhttptest,0
+Bot,Infiltration,0
+Bot,PortScan,0
+Bot,FTP-Patator,0
+Bot,DoS slowloris,0
+DoS GoldenEye,Heartbleed,0
+DoS GoldenEye,FTP-Patator,0
+DoS GoldenEye,DoS slowloris,0
+DoS GoldenEye,DoS Hulk,0
+DoS GoldenEye,Bot,0
+DoS GoldenEye,DDoS,0
+DoS GoldenEye,BENIGN,0
+DoS GoldenEye,Web Attack � Brute Force,0
+DoS Hulk,Bot,0
+DoS GoldenEye,Web Attack � XSS,0
+DoS GoldenEye,Web Attack � Sql Injection,0
+DoS Hulk,DDoS,0
+DoS Hulk,DoS Slowhttptest,0
+DoS GoldenEye,Infiltration,0
+DoS GoldenEye,SSH-Patator,0
+DoS GoldenEye,PortScan,0
+DoS Hulk,Infiltration,0
+DoS Hulk,Heartbleed,0
+DoS Hulk,FTP-Patator,0
+DoS Hulk,Web Attack � Brute Force,0
+DDoS,SSH-Patator,0
+DDoS,Web Attack � Brute Force,0
+DDoS,Web Attack � Sql Injection,0
+DDoS,PortScan,0
+DDoS,Web Attack � XSS,0
+Bot,SSH-Patator,0
+Bot,Web Attack � XSS,0
+Bot,Web Attack � Sql Injection,0
+DDoS,Bot,0
+DDoS,DoS GoldenEye,0
+DDoS,DoS Slowhttptest,0
+Bot,Heartbleed,0
+DoS Slowhttptest,Web Attack � Brute Force,0
+DoS Slowhttptest,SSH-Patator,0
+DoS Slowhttptest,PortScan,0
+DoS Slowhttptest,Infiltration,0
+DoS Slowhttptest,Heartbleed,0
+DoS Slowhttptest,FTP-Patator,0
+DoS Slowhttptest,DoS Hulk,0
+DoS Slowhttptest,DoS GoldenEye,0
+DoS Hulk,SSH-Patator,0
+DoS Slowhttptest,DDoS,0
+DoS Slowhttptest,Bot,0
+DoS Hulk,Web Attack � Sql Injection,0
+DoS slowloris,FTP-Patator,0
+DoS slowloris,Heartbleed,0
+DoS Slowhttptest,Web Attack � XSS,0
+DoS Slowhttptest,Web Attack � Sql Injection,0
+FTP-Patator,BENIGN,0
+FTP-Patator,Bot,0
+FTP-Patator,DDoS,0
+FTP-Patator,DoS GoldenEye,0
+FTP-Patator,DoS Hulk,0
+FTP-Patator,DoS Slowhttptest,0
+FTP-Patator,DoS slowloris,0
+FTP-Patator,Heartbleed,0
+FTP-Patator,Infiltration,0
+FTP-Patator,PortScan,0
+DoS slowloris,Infiltration,0
+DoS slowloris,PortScan,0
+DoS slowloris,Bot,0
+DoS slowloris,DDoS,0
+DoS slowloris,DoS GoldenEye,0
+DoS slowloris,DoS Hulk,0
+Heartbleed,Bot,0
+Heartbleed,BENIGN,0
+FTP-Patator,Web Attack � XSS,0
+FTP-Patator,Web Attack � Sql Injection,0
+Heartbleed,DoS slowloris,0
+Heartbleed,DDoS,0
+Heartbleed,DoS Hulk,0
+Heartbleed,DoS GoldenEye,0
+Heartbleed,PortScan,0
+Heartbleed,SSH-Patator,0
+Heartbleed,Web Attack � Sql Injection,0
+Heartbleed,Web Attack � Brute Force,0
+Heartbleed,Web Attack � XSS,0
+Heartbleed,FTP-Patator,0
+Heartbleed,Infiltration,0
+Heartbleed,DoS Slowhttptest,0
+Infiltration,DoS GoldenEye,0
+Infiltration,DDoS,0
+Infiltration,Bot,0
+Infiltration,DoS Hulk,0
+Infiltration,Heartbleed,0
+Infiltration,DoS Slowhttptest,0
+Infiltration,DoS slowloris,0
+Infiltration,FTP-Patator,0
+Infiltration,Web Attack � Brute Force,0
+Infiltration,SSH-Patator,0
+FTP-Patator,SSH-Patator,0
+FTP-Patator,Web Attack � Brute Force,0
+DoS slowloris,SSH-Patator,0
+DoS slowloris,Web Attack � Brute Force,0
+DoS slowloris,Web Attack � Sql Injection,0
+DoS slowloris,Web Attack � XSS,0
+PortScan,DoS Slowhttptest,0
+PortScan,DoS Hulk,0
+PortScan,DDoS,0
+Infiltration,Web Attack � Sql Injection,0
+Infiltration,Web Attack � XSS,0
+Infiltration,PortScan,0
+PortScan,Heartbleed,0
+PortScan,FTP-Patator,0
+SSH-Patator,BENIGN,0
+SSH-Patator,Bot,0
+SSH-Patator,DDoS,0
+SSH-Patator,DoS GoldenEye,0
+PortScan,Infiltration,0
+PortScan,SSH-Patator,0
+PortScan,Web Attack � Sql Injection,0
+PortScan,Web Attack � XSS,0
+SSH-Patator,Heartbleed,0
+SSH-Patator,Infiltration,0
+SSH-Patator,PortScan,0
+SSH-Patator,Web Attack � Brute Force,0
+SSH-Patator,Web Attack � Sql Injection,0
+SSH-Patator,Web Attack � XSS,0
+Web Attack � Brute Force,BENIGN,0
+Web Attack � Brute Force,Bot,0
+Web Attack � Brute Force,DDoS,0
+Web Attack � Brute Force,DoS GoldenEye,0
+Web Attack � Brute Force,DoS Hulk,0
+Web Attack � Brute Force,DoS Slowhttptest,0
+SSH-Patator,DoS Hulk,0
+SSH-Patator,DoS Slowhttptest,0
+SSH-Patator,DoS slowloris,0
+SSH-Patator,FTP-Patator,0
+Web Attack � Brute Force,Infiltration,0
+Web Attack � Brute Force,Heartbleed,0
+Web Attack � Brute Force,FTP-Patator,0
+Web Attack � Brute Force,DoS slowloris,0
+Web Attack � Sql Injection,BENIGN,0
+Web Attack � Brute Force,PortScan,0
+Web Attack � Brute Force,SSH-Patator,0
+Web Attack � Brute Force,Web Attack � Sql Injection,0
+Web Attack � Sql Injection,DoS Hulk,0
+Web Attack � Sql Injection,DoS Slowhttptest,0
+Web Attack � Sql Injection,DoS slowloris,0
+Web Attack � Sql Injection,FTP-Patator,0
+Web Attack � Sql Injection,Heartbleed,0
+Web Attack � Sql Injection,Bot,0
+Web Attack � Sql Injection,DDoS,0
+Web Attack � Sql Injection,DoS GoldenEye,0
+Web Attack � Sql Injection,SSH-Patator,0
+Web Attack � Sql Injection,PortScan,0
+Web Attack � Sql Injection,Infiltration,0
+Web Attack � XSS,BENIGN,0
+Web Attack � XSS,Bot,0
+Web Attack � XSS,DDoS,0
+Web Attack � XSS,DoS Hulk,0
+Web Attack � Sql Injection,Web Attack � XSS,0
+Web Attack � XSS,DoS Slowhttptest,0
+Web Attack � XSS,DoS slowloris,0
+Web Attack � XSS,Heartbleed,0
+Web Attack � XSS,FTP-Patator,0
+Web Attack � XSS,Infiltration,0
+Web Attack � XSS,PortScan,0
+Web Attack � XSS,SSH-Patator,0
+Web Attack � XSS,Web Attack � Sql Injection,0

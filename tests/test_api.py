@@ -4,34 +4,29 @@ import io
 import numpy as np
 import pandas as pd
 import pytest
-import torch
 
 from fastapi.testclient import TestClient
 from src.api import main as api
 
 
-class IdentityTransformer:
-    """Test transformer that leaves values unchanged."""
+class FakeModel:
+    """Simple fake classifier for testing API endpoints."""
 
-    def transform(self, values):
-        return np.asarray(values, dtype=np.float32)
+    classes_ = np.array(["BENIGN", "Bot"])
 
+    def predict(self, values):
+        return np.array(["BENIGN"] * len(values))
 
-class FakeModel(torch.nn.Module):
-    """Small deterministic model for API testing."""
-
-    def forward(self, x):
-        logits = torch.tensor(
-            [2.0, 0.0],
-            dtype=torch.float32,
-            device=x.device
+    def predict_proba(self, values):
+        return np.tile(
+            np.array([[0.8, 0.2]], dtype=float),
+            (len(values), 1)
         )
-        return logits.repeat(x.shape[0], 1)
 
 
 @pytest.fixture
 def client(monkeypatch):
-    """Provide an isolated API test environment."""
+    """Create an isolated test API with a fake classifier."""
 
     monkeypatch.setattr(
         api,
@@ -49,15 +44,6 @@ def client(monkeypatch):
         api,
         "model",
         FakeModel()
-    )
-
-    monkeypatch.setattr(
-        api,
-        "preprocessing",
-        {
-            "imputer": IdentityTransformer(),
-            "scaler": IdentityTransformer()
-        }
     )
 
     return TestClient(api.app)
@@ -102,7 +88,6 @@ def test_valid_single_prediction(client):
 
     assert data["predicted_class"] == "BENIGN"
     assert data["traffic_category"] == "BENIGN"
-    assert "top_predictions" in data
     assert len(data["top_predictions"]) == 2
 
 
@@ -172,7 +157,9 @@ def test_csv_batch_prediction(client):
     assert response.headers["content-type"].startswith("text/csv")
     assert response.headers["x-total-records"] == "3"
 
-    predictions = pd.read_csv(io.StringIO(response.text))
+    predictions = pd.read_csv(
+        io.StringIO(response.text)
+    )
 
     assert len(predictions) == 3
     assert "predicted_class" in predictions.columns
@@ -181,18 +168,12 @@ def test_csv_batch_prediction(client):
 
 
 def test_csv_missing_features_returns_422(client):
-    csv_content = (
-        "feature_1\n"
-        "10\n"
-        "20\n"
-    )
-
     response = client.post(
         "/predict-csv",
         files={
             "file": (
                 "invalid.csv",
-                csv_content,
+                "feature_1\n10\n20\n",
                 "text/csv"
             )
         }

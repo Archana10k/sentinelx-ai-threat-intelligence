@@ -1,0 +1,10 @@
+{
+    "model": "HistGradientBoosting - Uniform",
+    "model_file": "C:\\Users\\archa\\Documents\\sentinelx-ai-threat-intelligence\\data\\models\\class_weight_experiments\\hist_gradient_uniform.joblib",
+    "test_split_id": 2,
+    "test_records": 387362,
+    "feature_count": 78,
+    "test_split_used_for_training": false,
+    "test_split_used_for_tuning": false,
+    "note": "This model was evaluated on the existing group-aware test split. The test split has also been used previously to evaluate another candidate model."
+}

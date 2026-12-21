@@ -1,0 +1,6 @@
+metric,count,rate
+Actual BENIGN records,323519,
+BENIGN incorrectly flagged as attack,766,0.0023677125609315062
+Actual attack records,63843,
+Attacks missed as BENIGN,139,0.002177215982958194
+Attacks detected as non-BENIGN,63704,0.9978227840170418

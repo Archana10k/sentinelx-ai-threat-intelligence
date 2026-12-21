@@ -1,0 +1,31 @@
+{
+    "evaluation_time_utc": "2026-12-21T14:44:52.808387+00:00",
+    "model": "data\\models\\resampling_experiments\\hyperparameter_tuning\\higher_capacity.joblib",
+    "model_type": "HistGradientBoostingClassifier",
+    "dataset": "data\\processed\\master_dataset.csv",
+    "test_split_value": 2,
+    "test_records_evaluated": 387362,
+    "feature_count": 78,
+    "class_count": 15,
+    "classes": [
+        "BENIGN",
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "Heartbleed",
+        "Infiltration",
+        "PortScan",
+        "SSH-Patator",
+        "Web Attack \ufffd Brute Force",
+        "Web Attack \ufffd Sql Injection",
+        "Web Attack \ufffd XSS"
+    ],
+    "batch_size": 50000,
+    "preprocessing": "Numeric conversion, infinity-to-NaN; HistGradientBoosting native missing-value handling.",
+    "test_data_used_for_training_or_tuning": false,
+    "metrics_file": "final_metrics.csv"
+}
