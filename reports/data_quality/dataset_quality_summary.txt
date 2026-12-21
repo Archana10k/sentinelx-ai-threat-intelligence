@@ -1,0 +1,36 @@
+SENTINELX DATASET QUALITY AUDIT
+=============================================
+Total records: 2,574,264
+Total columns: 80
+Total traffic classes: 15
+Total source files: 8
+Total missing values: 3,248
+Unique feature fingerprints: 2,520,695
+Repeated feature fingerprints: 34,750
+Conflicting feature fingerprints: 1
+Rare classes below 1000 rows: 4
+
+CLASS DISTRIBUTION:
+                     class   count  percentage  imbalance_ratio_vs_largest
+                    BENIGN 2148386   83.456320                    1.000000
+                  DoS Hulk  172849    6.714502                   12.429265
+                      DDoS  128016    4.972917                   16.782168
+                  PortScan   90819    3.527960                   23.655689
+             DoS GoldenEye   10286    0.399571                  208.865059
+               FTP-Patator    5933    0.230474                  362.107871
+             DoS slowloris    5385    0.209186                  398.957474
+          DoS Slowhttptest    5228    0.203087                  410.938409
+               SSH-Patator    3219    0.125045                  667.407891
+                       Bot    1953    0.075866                 1100.044035
+  Web Attack � Brute Force    1470    0.057104                 1461.487075
+          Web Attack � XSS     652    0.025328                 3295.070552
+              Infiltration      36    0.001398                59677.388889
+Web Attack � Sql Injection      21    0.000816               102304.095238
+                Heartbleed      11    0.000427               195307.818182
+
+RARE CLASSES:
+                     class  count  percentage  imbalance_ratio_vs_largest
+          Web Attack � XSS    652    0.025328                 3295.070552
+              Infiltration     36    0.001398                59677.388889
+Web Attack � Sql Injection     21    0.000816               102304.095238
+                Heartbleed     11    0.000427               195307.818182

@@ -243,3 +243,7 @@ data/group_aware/*.npy
 # Trained model artifacts
 data/models/
 models/
+# Local dataset audit databases
+reports/data_quality/*.sqlite
+*.sqlite
+*.db
