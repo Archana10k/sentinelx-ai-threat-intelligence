@@ -1,0 +1,8 @@
+Metric,Count
+Unique feature fingerprints,2521658
+Fingerprints appearing in multiple splits,18537
+Train and validation overlap,9504
+Train and test overlap,9540
+Validation and test overlap,2933
+Fingerprints present in all three splits,1720
+Fingerprints with conflicting targets,698
