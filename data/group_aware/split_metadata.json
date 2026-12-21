@@ -1,0 +1,19 @@
+{
+    "total_records": 2574264,
+    "feature_columns": 78,
+    "split_method": "deterministic feature fingerprint",
+    "fingerprint": "pandas hash_pandas_object (64-bit)",
+    "split_percentages": {
+        "train": 70,
+        "validation": 15,
+        "test": 15
+    },
+    "split_counts": {
+        "train": 1800935,
+        "validation": 385967,
+        "test": 387362
+    },
+    "assignment_file": "row_split_assignment.npy",
+    "summary_file": "group_split_summary.csv",
+    "group_leakage_prevention": "Identical normalized feature rows map to the same split using a deterministic fingerprint."
+}

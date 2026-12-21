@@ -1,0 +1,46 @@
+label,split,records,percentage_of_class
+BENIGN,train,1502660,69.944
+BENIGN,validation,322207,14.998
+BENIGN,test,323519,15.059
+Bot,train,1353,69.278
+Bot,validation,302,15.463
+Bot,test,298,15.259
+DDoS,train,89692,70.063
+DDoS,validation,19140,14.951
+DDoS,test,19184,14.986
+DoS GoldenEye,train,7261,70.591
+DoS GoldenEye,validation,1517,14.748
+DoS GoldenEye,test,1508,14.661
+DoS Hulk,train,121070,70.044
+DoS Hulk,validation,25940,15.007
+DoS Hulk,test,25839,14.949
+DoS Slowhttptest,train,3705,70.868
+DoS Slowhttptest,validation,758,14.499
+DoS Slowhttptest,test,765,14.633
+DoS slowloris,train,3757,69.768
+DoS slowloris,validation,790,14.67
+DoS slowloris,test,838,15.562
+FTP-Patator,train,4130,69.611
+FTP-Patator,validation,909,15.321
+FTP-Patator,test,894,15.068
+Heartbleed,train,8,72.727
+Heartbleed,validation,2,18.182
+Heartbleed,test,1,9.091
+Infiltration,train,24,66.667
+Infiltration,validation,5,13.889
+Infiltration,test,7,19.444
+PortScan,train,63481,69.898
+PortScan,validation,13606,14.981
+PortScan,test,13732,15.12
+SSH-Patator,train,2301,71.482
+SSH-Patator,validation,464,14.414
+SSH-Patator,test,454,14.104
+Web Attack � Brute Force,train,1029,70.0
+Web Attack � Brute Force,validation,225,15.306
+Web Attack � Brute Force,test,216,14.694
+Web Attack � Sql Injection,train,14,66.667
+Web Attack � Sql Injection,validation,4,19.048
+Web Attack � Sql Injection,test,3,14.286
+Web Attack � XSS,train,450,69.018
+Web Attack � XSS,validation,98,15.031
+Web Attack � XSS,test,104,15.951
