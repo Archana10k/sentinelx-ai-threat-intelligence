@@ -1,0 +1,21 @@
+{
+    "model": "higher_capacity.joblib",
+    "explainer": "SHAP permutation explainer",
+    "background_records": 30,
+    "explained_validation_records": 8,
+    "feature_count": 78,
+    "class_count": 15,
+    "test_split_used": false,
+    "top_features": [
+        "Destination Port",
+        "PSH Flag Count",
+        "Init_Win_bytes_forward",
+        "Packet Length Mean",
+        "Total Length of Fwd Packets",
+        "Bwd Packet Length Min",
+        "Fwd IAT Min",
+        "Bwd Packets/s",
+        "Init_Win_bytes_backward",
+        "Flow IAT Min"
+    ]
+}
