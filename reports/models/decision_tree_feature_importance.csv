@@ -1,0 +1,79 @@
+Feature,Importance,Model
+Destination Port,0.22837975807812474,Decision Tree
+Init_Win_bytes_backward,0.10837021122610249,Decision Tree
+Bwd Packet Length Max,0.07416232384330923,Decision Tree
+Flow Bytes/s,0.07130841133246914,Decision Tree
+Flow Duration,0.05803048765717328,Decision Tree
+Bwd Packets/s,0.05543853306680552,Decision Tree
+min_seg_size_forward,0.04976168510284581,Decision Tree
+Active Min,0.03750278786375532,Decision Tree
+PSH Flag Count,0.03352115090279249,Decision Tree
+Bwd IAT Max,0.032690634765044406,Decision Tree
+Fwd Packet Length Mean,0.02551794421186776,Decision Tree
+Packet Length Mean,0.024692399987509175,Decision Tree
+Flow IAT Std,0.023417677232052247,Decision Tree
+Flow IAT Min,0.017254187823138332,Decision Tree
+Fwd IAT Min,0.012888986217533442,Decision Tree
+Fwd Header Length.1,0.012067053566170258,Decision Tree
+Bwd Packet Length Min,0.011755675288823004,Decision Tree
+Init_Win_bytes_forward,0.010679370067686024,Decision Tree
+Max Packet Length,0.01053521713742173,Decision Tree
+Fwd Packet Length Std,0.009895100999412203,Decision Tree
+Flow IAT Mean,0.009139611783127279,Decision Tree
+Subflow Fwd Bytes,0.008809374316444293,Decision Tree
+Fwd Packets/s,0.007532076501767377,Decision Tree
+Subflow Bwd Bytes,0.0075113608471187535,Decision Tree
+Idle Min,0.007272411831069013,Decision Tree
+Fwd Packet Length Max,0.007077310695938774,Decision Tree
+Fwd IAT Std,0.006891017641288915,Decision Tree
+Average Packet Size,0.006017451199030378,Decision Tree
+Total Length of Fwd Packets,0.0054845780556263286,Decision Tree
+Flow IAT Max,0.005454299914172712,Decision Tree
+Fwd IAT Mean,0.00434144620127811,Decision Tree
+Idle Std,0.002350813893589827,Decision Tree
+Fwd IAT Max,0.0020162493894577936,Decision Tree
+Flow Packets/s,0.0020097867522313284,Decision Tree
+Avg Bwd Segment Size,0.001672003426582764,Decision Tree
+Bwd IAT Min,0.0009579464315921076,Decision Tree
+Total Fwd Packets,0.0008871320083064302,Decision Tree
+Bwd Packet Length Std,0.0008670441817750368,Decision Tree
+Bwd IAT Mean,0.0007760487478959486,Decision Tree
+Bwd IAT Std,0.0006347868679453953,Decision Tree
+Active Mean,0.0006253134355876347,Decision Tree
+Packet Length Std,0.0005838966452703799,Decision Tree
+ACK Flag Count,0.0005409555013221763,Decision Tree
+Avg Fwd Segment Size,0.0005147889947132598,Decision Tree
+Fwd IAT Total,0.0003656118269365749,Decision Tree
+Packet Length Variance,0.0003579423240700818,Decision Tree
+Total Length of Bwd Packets,0.0002320085733052724,Decision Tree
+URG Flag Count,0.00021976411719093272,Decision Tree
+Total Backward Packets,0.00019358897027664233,Decision Tree
+Down/Up Ratio,0.00019013069595867033,Decision Tree
+Subflow Fwd Packets,0.00018717376672261414,Decision Tree
+Bwd Header Length,0.00015413207584047945,Decision Tree
+Active Std,0.00011693903291029282,Decision Tree
+FIN Flag Count,6.829026013841402e-05,Decision Tree
+Min Packet Length,4.185297725495158e-05,Decision Tree
+Bwd Packet Length Mean,3.51418071125707e-05,Decision Tree
+Bwd IAT Total,1.2193911204081479e-07,Decision Tree
+Fwd Header Length,1.5461959960874048e-15,Decision Tree
+act_data_pkt_fwd,3.9623468668922304e-16,Decision Tree
+Fwd Packet Length Min,0.0,Decision Tree
+Bwd URG Flags,0.0,Decision Tree
+Fwd URG Flags,0.0,Decision Tree
+RST Flag Count,0.0,Decision Tree
+SYN Flag Count,0.0,Decision Tree
+Bwd PSH Flags,0.0,Decision Tree
+Fwd PSH Flags,0.0,Decision Tree
+Fwd Avg Packets/Bulk,0.0,Decision Tree
+Fwd Avg Bytes/Bulk,0.0,Decision Tree
+CWE Flag Count,0.0,Decision Tree
+ECE Flag Count,0.0,Decision Tree
+Bwd Avg Bulk Rate,0.0,Decision Tree
+Bwd Avg Packets/Bulk,0.0,Decision Tree
+Bwd Avg Bytes/Bulk,0.0,Decision Tree
+Fwd Avg Bulk Rate,0.0,Decision Tree
+Subflow Bwd Packets,0.0,Decision Tree
+Active Max,0.0,Decision Tree
+Idle Mean,0.0,Decision Tree
+Idle Max,0.0,Decision Tree

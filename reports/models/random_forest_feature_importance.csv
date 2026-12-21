@@ -1,0 +1,79 @@
+Feature,Importance,Model
+Destination Port,0.05819491850937297,Random Forest
+Init_Win_bytes_backward,0.03925404384218449,Random Forest
+Total Length of Bwd Packets,0.035685396736736305,Random Forest
+Fwd Packet Length Max,0.029789109309341942,Random Forest
+Max Packet Length,0.029060453252592076,Random Forest
+Init_Win_bytes_forward,0.026807054362079433,Random Forest
+Bwd Header Length,0.02595567892695814,Random Forest
+Bwd Packet Length Max,0.02543786775624057,Random Forest
+Flow IAT Max,0.024685028203141654,Random Forest
+Bwd Packets/s,0.02442792677931558,Random Forest
+Fwd Packet Length Std,0.022750150873865064,Random Forest
+Flow Packets/s,0.02192369364131939,Random Forest
+Average Packet Size,0.021879367209506322,Random Forest
+Flow IAT Std,0.021626177055618354,Random Forest
+Avg Bwd Segment Size,0.02109510423698919,Random Forest
+Total Backward Packets,0.02104353897896893,Random Forest
+Fwd IAT Mean,0.020888215622164495,Random Forest
+Flow Duration,0.02087114974287467,Random Forest
+Packet Length Mean,0.020390827724563975,Random Forest
+Flow IAT Mean,0.020017347145682377,Random Forest
+Subflow Fwd Bytes,0.019711259594985042,Random Forest
+Bwd Packet Length Mean,0.01960312282901498,Random Forest
+Subflow Bwd Bytes,0.017969115339531216,Random Forest
+Bwd Packet Length Min,0.017514230475348294,Random Forest
+Fwd Header Length.1,0.016942816852675253,Random Forest
+Fwd IAT Max,0.016419162767163202,Random Forest
+Avg Fwd Segment Size,0.016415934150206223,Random Forest
+min_seg_size_forward,0.016342003279284277,Random Forest
+Packet Length Variance,0.01615348342150957,Random Forest
+Fwd IAT Total,0.015894454896122363,Random Forest
+Packet Length Std,0.015480727052946,Random Forest
+Fwd Packet Length Mean,0.015405521796278833,Random Forest
+act_data_pkt_fwd,0.015088259834472534,Random Forest
+Total Length of Fwd Packets,0.014341752567970439,Random Forest
+Fwd IAT Min,0.013025787926766001,Random Forest
+Fwd Packets/s,0.012990897682312567,Random Forest
+Fwd Header Length,0.012623020800536237,Random Forest
+Fwd IAT Std,0.01261381845960124,Random Forest
+Subflow Fwd Packets,0.012505165832976192,Random Forest
+Bwd Packet Length Std,0.011359587985175163,Random Forest
+Flow Bytes/s,0.01120144570321685,Random Forest
+Bwd IAT Total,0.010762953591428516,Random Forest
+Total Fwd Packets,0.010449660258457246,Random Forest
+Flow IAT Min,0.009566130156991919,Random Forest
+Bwd IAT Max,0.009526317107453783,Random Forest
+Active Min,0.009105859868961928,Random Forest
+Bwd IAT Min,0.00889292184974405,Random Forest
+Bwd IAT Mean,0.00877124625282232,Random Forest
+Subflow Bwd Packets,0.008678353126495012,Random Forest
+Idle Max,0.007935943919769895,Random Forest
+PSH Flag Count,0.007802916374834811,Random Forest
+Idle Min,0.007662368341349892,Random Forest
+Min Packet Length,0.007453981054050889,Random Forest
+Bwd IAT Std,0.007346328532493633,Random Forest
+Active Mean,0.0068760437473702855,Random Forest
+ACK Flag Count,0.004996419410201317,Random Forest
+Active Max,0.004449144888339668,Random Forest
+Fwd Packet Length Min,0.004022339446373535,Random Forest
+URG Flag Count,0.0032786003587994684,Random Forest
+Idle Mean,0.002463193616442094,Random Forest
+Down/Up Ratio,0.002089187671345782,Random Forest
+Fwd PSH Flags,0.0020103068728977596,Random Forest
+SYN Flag Count,0.0019616491217631154,Random Forest
+Idle Std,0.0013034110736526937,Random Forest
+FIN Flag Count,0.0011168001432171222,Random Forest
+Active Std,9.330405713483731e-05,Random Forest
+ECE Flag Count,2.415297964794706e-19,Random Forest
+Bwd URG Flags,0.0,Random Forest
+Bwd PSH Flags,0.0,Random Forest
+Fwd URG Flags,0.0,Random Forest
+RST Flag Count,0.0,Random Forest
+Bwd Avg Bulk Rate,0.0,Random Forest
+Bwd Avg Bytes/Bulk,0.0,Random Forest
+Bwd Avg Packets/Bulk,0.0,Random Forest
+Fwd Avg Packets/Bulk,0.0,Random Forest
+Fwd Avg Bytes/Bulk,0.0,Random Forest
+CWE Flag Count,0.0,Random Forest
+Fwd Avg Bulk Rate,0.0,Random Forest
