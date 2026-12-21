@@ -1,0 +1,2 @@
+model,best_epoch,validation_records,accuracy,balanced_accuracy,macro_f1,weighted_f1
+PyTorch ANN,16,385967,0.8996779517419883,0.8329137254519475,0.471509818469954,0.9216221950454385

@@ -1,0 +1,32 @@
+{
+    "model": "SentinelX PyTorch ANN",
+    "device": "cpu",
+    "features": 78,
+    "classes": [
+        "BENIGN",
+        "Bot",
+        "DDoS",
+        "DoS GoldenEye",
+        "DoS Hulk",
+        "DoS Slowhttptest",
+        "DoS slowloris",
+        "FTP-Patator",
+        "Heartbleed",
+        "Infiltration",
+        "PortScan",
+        "SSH-Patator",
+        "Web Attack \ufffd Brute Force",
+        "Web Attack \ufffd Sql Injection",
+        "Web Attack \ufffd XSS"
+    ],
+    "training_sample_records": 25465,
+    "validation_records": 385967,
+    "best_epoch": 16,
+    "best_validation_macro_f1": 0.471509818469954,
+    "test_split_used": false,
+    "split_mapping": {
+        "0": "train",
+        "1": "validation",
+        "2": "test"
+    }
+}
