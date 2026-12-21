@@ -1,0 +1,9 @@
+SENTINELX MODEL SELECTION - VALIDATION ONLY
+=======================================================
+Top model by macro-F1: Hist Gradient Boosting
+Validation macro-F1: 0.880263
+
+This is a provisional candidate, not a final test result.
+Review rare-class recall, false alarms and missed attacks
+before selecting the production model.
+The untouched test split has not been evaluated here.
