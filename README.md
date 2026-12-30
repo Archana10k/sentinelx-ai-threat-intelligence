@@ -53,6 +53,77 @@ Dataset preparation includes:
 
 **Dataset note:** The original dataset is not included in this repository. Users must obtain the dataset separately and prepare the expected local data files.
 
+
+### Reproducing the Dataset and Model Pipeline
+
+The following steps describe how to prepare the dataset and reproduce the selected model workflow.
+
+**Expected input:**
+
+Place the eight CICIDS2017 source CSV files inside:
+
+```text
+data/raw/cicids2017/
+```
+
+**Step 1: Clean the source datasets**
+
+```bash
+python src/clean_all_datasets.py
+```
+
+This generates cleaned CSV files and a cleaning report in `data/processed/`.
+
+**Step 2: Build the consolidated dataset**
+
+```bash
+python src/build_master_dataset.py
+```
+
+This combines the eight cleaned CSV files into:
+
+```text
+data/processed/master_dataset.csv
+```
+
+**Step 3: Generate group-aware data splits**
+
+```bash
+python src/create_group_aware_splits.py
+```
+
+This creates the split assignment file:
+
+```text
+data/group_aware/row_split_assignment.npy
+```
+
+The split assignments are:
+
+- `0`: Training
+- `1`: Validation
+- `2`: Testing
+
+Identical feature fingerprints are assigned to the same split to reduce duplicate-feature leakage across datasets.
+
+**Step 4: Run class-weight experiments**
+
+```bash
+python src/optimize_class_weights.py
+```
+
+This evaluates class-weight strategies and generates candidate HistGradientBoosting models.
+
+The selected API model is:
+
+```text
+data/models/class_weight_experiments/hist_gradient_uniform.joblib
+```
+
+**Important:** Dataset preparation and model experiments can require substantial processing time and memory. The dataset, generated split assignments, reports and trained model artifacts are not included in the GitHub repository.
+
+The test split was not used to train or tune the selected model, but it was used to evaluate candidates during model selection. Therefore, it should not be described as a completely untouched final test set.
+
 ## Model Development
 
 Multiple machine learning approaches were evaluated.
