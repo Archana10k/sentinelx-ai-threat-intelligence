@@ -1,0 +1,43 @@
+actual_class,predicted_class,correct,detected_as_attack
+DDoS,DDoS,True,True
+DDoS,DDoS,True,True
+DDoS,DDoS,True,True
+PortScan,PortScan,True,True
+PortScan,PortScan,True,True
+PortScan,PortScan,True,True
+Bot,Bot,True,True
+Bot,Bot,True,True
+Bot,Bot,True,True
+Infiltration,Infiltration,True,True
+Infiltration,Infiltration,True,True
+Infiltration,Infiltration,True,True
+Web Attack � Brute Force,Web Attack � Brute Force,True,True
+Web Attack � Brute Force,Web Attack � Brute Force,True,True
+Web Attack � Brute Force,Web Attack � Brute Force,True,True
+Web Attack � XSS,Web Attack � XSS,True,True
+Web Attack � XSS,Web Attack � XSS,True,True
+Web Attack � XSS,Web Attack � XSS,True,True
+Web Attack � Sql Injection,Web Attack � Sql Injection,True,True
+Web Attack � Sql Injection,Web Attack � Sql Injection,True,True
+Web Attack � Sql Injection,Web Attack � Sql Injection,True,True
+FTP-Patator,Web Attack � XSS,False,True
+FTP-Patator,BENIGN,False,False
+FTP-Patator,BENIGN,False,False
+SSH-Patator,SSH-Patator,True,True
+SSH-Patator,SSH-Patator,True,True
+SSH-Patator,SSH-Patator,True,True
+DoS slowloris,Web Attack � XSS,False,True
+DoS slowloris,BENIGN,False,False
+DoS slowloris,BENIGN,False,False
+DoS Slowhttptest,BENIGN,False,False
+DoS Slowhttptest,DoS Slowhttptest,True,True
+DoS Slowhttptest,DoS Slowhttptest,True,True
+DoS Hulk,DoS Hulk,True,True
+DoS Hulk,DoS Hulk,True,True
+DoS Hulk,DoS Hulk,True,True
+DoS GoldenEye,DoS GoldenEye,True,True
+DoS GoldenEye,DoS GoldenEye,True,True
+DoS GoldenEye,DoS GoldenEye,True,True
+Heartbleed,Heartbleed,True,True
+Heartbleed,Heartbleed,True,True
+Heartbleed,Heartbleed,True,True

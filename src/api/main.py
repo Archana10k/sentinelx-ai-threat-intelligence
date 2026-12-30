@@ -22,9 +22,8 @@ MODEL_FILE = (
     ROOT
     / "data"
     / "models"
-    / "resampling_experiments"
-    / "hyperparameter_tuning"
-    / "higher_capacity.joblib"
+    / "class_weight_experiments"
+    / "hist_gradient_uniform.joblib"
 )
 
 DATA_FILE = ROOT / "data" / "processed" / "master_dataset.csv"
