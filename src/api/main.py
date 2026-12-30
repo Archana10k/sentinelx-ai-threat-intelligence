@@ -1,6 +1,7 @@
 
 from pathlib import Path
 import io
+import json
 
 import joblib
 import numpy as np
@@ -18,15 +19,9 @@ from pydantic import BaseModel, Field
 
 ROOT = Path(__file__).resolve().parents[2]
 
-MODEL_FILE = (
-    ROOT
-    / "data"
-    / "models"
-    / "class_weight_experiments"
-    / "hist_gradient_uniform.joblib"
-)
+MODEL_FILE = ROOT / "deployment" / "sentinelx_model.joblib"
 
-DATA_FILE = ROOT / "data" / "processed" / "master_dataset.csv"
+SCHEMA_FILE = ROOT / "src" / "api" / "feature_schema.json"
 
 MAX_RECORDS = 10000
 CHUNK_SIZE = 2000
@@ -51,6 +46,7 @@ feature_columns = []
 class_names = []
 
 
+
 def load_artifacts():
     """Load the trained model and establish its exact feature order."""
 
@@ -59,29 +55,48 @@ def load_artifacts():
     if not MODEL_FILE.exists():
         raise FileNotFoundError(f"Model file not found: {MODEL_FILE}")
 
-    if not DATA_FILE.exists():
-        raise FileNotFoundError(f"Dataset file not found: {DATA_FILE}")
+    if not SCHEMA_FILE.exists():
+        raise FileNotFoundError(
+            f"Feature schema not found: {SCHEMA_FILE}"
+        )
 
     loaded_model = joblib.load(MODEL_FILE)
 
-    dataset_columns = pd.read_csv(DATA_FILE, nrows=0).columns.tolist()
+    with SCHEMA_FILE.open("r", encoding="utf-8") as file:
+        schema = json.load(file)
 
-    loaded_features = [
-        column
-        for column in dataset_columns
-        if column not in ["Label", "source_file"]
-    ]
+    loaded_features = schema.get("features")
+    schema_feature_count = schema.get("feature_count")
+
+    if not isinstance(loaded_features, list):
+        raise ValueError("Feature schema must contain a feature list.")
+
+    if not all(
+        isinstance(feature, str) and feature.strip()
+        for feature in loaded_features
+    ):
+        raise ValueError("Feature schema contains invalid feature names.")
+
+    if len(loaded_features) != schema_feature_count:
+        raise ValueError(
+            "Feature schema count does not match its feature list."
+        )
 
     expected_features = getattr(loaded_model, "n_features_in_", None)
 
     if expected_features is None:
-        raise ValueError("The loaded model does not expose n_features_in_.")
+        raise ValueError(
+            "The loaded model does not expose n_features_in_."
+        )
 
     if len(loaded_features) != expected_features:
         raise ValueError(
-            f"Feature mismatch: dataset has {len(loaded_features)} "
+            f"Feature mismatch: schema has {len(loaded_features)} "
             f"features, but model expects {expected_features}."
         )
+
+    if len(set(loaded_features)) != len(loaded_features):
+        raise ValueError("Feature schema contains duplicate feature names.")
 
     loaded_classes = list(loaded_model.classes_)
 
@@ -91,6 +106,7 @@ def load_artifacts():
     model = loaded_model
     feature_columns = loaded_features
     class_names = loaded_classes
+
 
 
 try:

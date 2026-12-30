@@ -1,11 +1,10 @@
-
 import io
+import os
 from pathlib import Path
 
 import pandas as pd
 import requests
 import streamlit as st
-
 
 # ============================================================
 # SENTINELX - AI THREAT INTELLIGENCE DASHBOARD
@@ -13,7 +12,21 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[2]
 
-API_BASE_URL = "http://127.0.0.1:8000"
+# API configuration:
+# 1. Environment variable (preferred)
+# 2. Streamlit Cloud secret
+# 3. Local development default
+
+API_BASE_URL = os.getenv("SENTINELX_API_URL", "").strip()
+
+if not API_BASE_URL:
+    try:
+        API_BASE_URL = st.secrets["SENTINELX_API_URL"]
+    except Exception:
+        API_BASE_URL = "http://127.0.0.1:8000"
+
+API_BASE_URL = API_BASE_URL.rstrip("/")
+
 API_URL = f"{API_BASE_URL}/predict-csv"
 HEALTH_URL = f"{API_BASE_URL}/health"
 
