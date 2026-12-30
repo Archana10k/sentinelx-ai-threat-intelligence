@@ -379,20 +379,43 @@ The dashboard provides access to these reports to help understand which network 
 
 **Important:** The existing SHAP reports are based on validation data. They are not automatically generated explanations for each newly uploaded prediction. SHAP feature contributions indicate model behavior, not causation.
 
+
 ## Testing
 
-Install development dependencies:
+SentinelX includes an automated API test suite built with Pytest and FastAPI TestClient.
+
+### Install development dependencies
 
 ```powershell
 python -m pip install -r requirements-dev.txt
 ```
 
-Run the API test suite using:
+### Run the API test suite
 
 ```powershell
 python -m pytest tests/test_api.py -v
 ```
 
-The existing API test suite covers:
+### Test Coverage
 
-- Root endpoint.
+The API test suite covers 10 test cases:
+
+1. Root endpoint response.
+2. API health endpoint and model status.
+3. Valid single-record prediction.
+4. Missing features in prediction requests.
+5. Unexpected extra features in prediction requests.
+6. Non-finite input value validation.
+7. CSV batch prediction.
+8. CSV files with missing required features.
+9. Invalid non-CSV file uploads.
+10. Empty CSV file validation.
+
+### Previous Test Results
+
+The test suite previously completed successfully:
+
+- **10 tests passed**
+- No test failures.
+
+These tests validate API endpoint behavior, input validation and CSV prediction handling.
