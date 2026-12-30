@@ -124,49 +124,51 @@ The application follows this workflow:
 
 ```text
 sentinelx-ai-threat-intelligence/
-â”‚
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ raw/
-â”‚   â”œâ”€â”€ processed/
-â”‚   â”œâ”€â”€ models/
-â”‚   â””â”€â”€ group_aware/
-â”‚
-â”œâ”€â”€ models/
-â”‚
-â”œâ”€â”€ reports/
-â”‚   â”œâ”€â”€ data_quality/
-â”‚   â”œâ”€â”€ eda/
-â”‚   â”œâ”€â”€ models/
-â”‚   â”œâ”€â”€ optimization/
-â”‚   â”œâ”€â”€ final_evaluation/
-â”‚   â”œâ”€â”€ uniform_candidate_test/
-â”‚   â”œâ”€â”€ error_analysis/
-â”‚   â”œâ”€â”€ validation/
-â”‚   â””â”€â”€ xai/
-â”‚
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ api/
-â”‚   â”‚   â””â”€â”€ main.py
-â”‚   â”‚
-â”‚   â”œâ”€â”€ dashboard/
-â”‚   â”‚   â””â”€â”€ app.py
-â”‚   â”‚
-â”‚   â”œâ”€â”€ build_master_dataset.py
-â”‚   â”œâ”€â”€ preprocess_dataset.py
-â”‚   â”œâ”€â”€ train_tree_models.py
-â”‚   â”œâ”€â”€ train_boosting_models.py
-â”‚   â”œâ”€â”€ train_deep_learning.py
-â”‚   â”œâ”€â”€ evaluate_final_model.py
-â”‚   â”œâ”€â”€ evaluate_uniform_candidate.py
-â”‚   â””â”€â”€ explainable_ai.py
-â”‚
-â”œâ”€â”€ tests/
-â”‚   â””â”€â”€ test_api.py
-â”‚
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ environment_test.py
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   ├── models/
+│   └── group_aware/
+│
+├── models/
+│
+├── reports/
+│   ├── data_quality/
+│   ├── eda/
+│   ├── models/
+│   ├── optimization/
+│   ├── final_evaluation/
+│   ├── uniform_candidate_test/
+│   ├── error_analysis/
+│   ├── validation/
+│   └── xai/
+│
+├── src/
+│   ├── api/
+│   │   └── main.py
+│   │
+│   ├── dashboard/
+│   │   └── app.py
+│   │
+│   ├── build_master_dataset.py
+│   ├── preprocess_dataset.py
+│   ├── train_tree_models.py
+│   ├── train_boosting_models.py
+│   ├── train_deep_learning.py
+│   ├── evaluate_final_model.py
+│   ├── evaluate_uniform_candidate.py
+│   └── explainable_ai.py
+│
+├── tests/
+│   └── test_api.py
+│
+├── requirements.txt
+├── requirements-dev.txt
+├── requirements-research.txt
+├── environment_test.py
+├── .gitignore
+└── README.md
 ```
 
 ## Installation and Setup
@@ -192,9 +194,29 @@ Activate it on Windows PowerShell:
 
 ### 3. Install dependencies
 
+Choose the dependency file based on your intended use.
+
+**Core application dependencies (API and dashboard):**
+
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
+
+**Development and testing dependencies:**
+
+```bash
+python -m pip install -r requirements-dev.txt
+```
+
+This includes the core application dependencies and testing tools such as pytest and httpx.
+
+**Research and explainability dependencies:**
+
+```bash
+python -m pip install -r requirements-research.txt
+```
+
+This includes the core application dependencies and research libraries such as SHAP, Matplotlib, Seaborn and PyTorch.
 
 ### 4. Prepare the required local artifacts
 
@@ -288,6 +310,12 @@ The dashboard provides access to these reports to help understand which network 
 
 ## Testing
 
+Install development dependencies:
+
+```powershell
+python -m pip install -r requirements-dev.txt
+```
+
 Run the API test suite using:
 
 ```powershell
@@ -297,42 +325,3 @@ python -m pytest tests/test_api.py -v
 The existing API test suite covers:
 
 - Root endpoint.
-- Health endpoint.
-- Single prediction.
-- Missing and unexpected features.
-- Invalid numeric values.
-- CSV batch predictions.
-- Missing CSV features.
-- Invalid upload formats.
-- Empty CSV uploads.
-
-## Limitations and Future Improvements
-
-Current limitations:
-
-- Performance on rare attack classes requires further investigation because some classes have very few evaluation samples.
-- The selected test split was previously used to compare another model candidate.
-- Model scores are not calibrated probabilities.
-- Existing SHAP reports are based on validation data rather than every uploaded prediction.
-- The current application uses local model and dataset artifacts.
-
-Potential future improvements:
-
-- Evaluate on additional independent network traffic datasets.
-- Improve rare-class detection.
-- Add calibrated prediction scores.
-- Generate on-demand explanations for uploaded traffic.
-- Introduce real-time network traffic ingestion.
-- Add monitoring and model-drift detection.
-- Improve deployment and scalability.
-
-## Author
-
-**Archana Kumari**
-
-- GitHub: https://github.com/Archana10k
-- LinkedIn: https://www.linkedin.com/in/archana-kumari-b82711307
-
----
-
-*SentinelX is an educational and portfolio-oriented cybersecurity machine learning project. Its predictions should not be treated as a substitute for a production-grade security monitoring system.*
