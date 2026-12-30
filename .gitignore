@@ -247,3 +247,5 @@ models/
 reports/data_quality/*.sqlite
 *.sqlite
 *.db
+# Local backup of previous dependency freeze
+requirements.full-freeze.backup.txt
