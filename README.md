@@ -4,6 +4,19 @@ An end-to-end machine learning cybersecurity platform designed to classify netwo
 
 SentinelX combines network traffic analysis, model evaluation, explainable AI, a FastAPI prediction service, and an interactive Streamlit dashboard.
 
+## Live Deployment
+
+| Component | Public URL |
+|---|---|
+| Streamlit Dashboard | https://sentinelx-ai-threat-intelligence-56tbvgyjv9wq9ncwf82gkp.streamlit.app/ |
+| FastAPI Backend | https://sentinelx-api-archana.onrender.com |
+| API Documentation | https://sentinelx-api-archana.onrender.com/docs |
+| API Health Check | https://sentinelx-api-archana.onrender.com/health |
+
+**Try SentinelX:** Upload a cleaned network traffic CSV file to classify network traffic as BENIGN or MALICIOUS and explore model insights.
+
+> Note: The public dashboard supports up to 10,000 records per upload. The free backend may take longer to respond after periods of inactivity.
+
 ## Key Features
 
 - **Multi-class traffic classification:** Classifies network traffic into 15 classes, including BENIGN and multiple attack categories.
